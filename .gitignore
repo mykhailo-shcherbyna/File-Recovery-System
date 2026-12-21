@@ -1,0 +1,52 @@
+# --- build output ---
+build/
+build-*/
+cmake-build-*/
+out/
+CMakeUserPresets.json
+x64/
+x86/
+Win32/
+Debug/
+Release/
+*.exe
+*.o
+*.obj
+*.pdb
+*.ilk
+*.idb
+*.tlog/
+*.log
+*.recipe
+BasicFileRecoverySystem/BasicFil.*/
+
+# --- IDE state ---
+.vs/
+.vscode/
+.idea/
+*.user
+*.suo
+*.sdf
+*.VC.db
+*.VC.opendb
+*.ipch
+CMakeLists.txt.user*
+
+# --- recovered files (main.cpp writes these into the working folder) ---
+extracted_files_single/
+extracted_files_multi/
+selftest_output/
+
+# --- raw disk images and dumps: never commit evidence or personal data ---
+*.img
+*.dd
+*.raw
+*.bin
+*.iso
+*.vhd
+*.vhdx
+*.vmdk
+*.E01
+*.e01
+*.aff
+*.alloc
